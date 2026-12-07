@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="fa" dir="rtl">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="مجموعه ابزارهای آنلاین رایگان برای متن، محاسبات، عکس، فایل و برنامه‌نویسی">
+<title>Mersad Tools | ابزارهای کاربردی آنلاین</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="top">
+  <a class="brand" href="#"><span class="logo">M</span><span>Mersad <b>Tools</b><small>ابزارهای ساده برای کارهای روزمره</small></span></a>
+  <div class="top-actions"><button id="themeBtn" class="ghost">☾ حالت شب</button><a class="toplink" href="#tools">ابزارها</a></div>
+</header>
+<section class="hero">
+  <div class="hero-copy"><span class="eyebrow">رایگان • سریع • بدون ثبت‌نام</span>
+  <h1>کارهای روزمره‌ات رو<br><em>ساده‌تر</em> انجام بده.</h1>
+  <p>از تبدیل متن و محاسبه گرفته تا عکس، فایل و ابزارهای برنامه‌نویسی؛ همه در یک جا.</p>
+  <div class="search-wrap"><span>⌕</span><input id="search" placeholder="دنبال چه ابزاری می‌گردی؟ مثلا تبدیل عکس..." aria-label="جستجوی ابزار"><kbd>جستجو</kbd></div>
+  <div class="hero-tags"><span>بدون نصب</span><span>مناسب موبایل</span><span>ابزارهای فارسی</span></div></div>
+  <div class="hero-art"><div class="orb"></div><div class="float-card fc1">✦ <b>ابزارهای کاربردی</b><small>برای هر روز</small></div><div class="float-card fc2"><span>⌘</span> متن، عکس، فایل</div><div class="float-card fc3">✓ سریع و ساده</div></div>
+</section>
+<main id="tools" class="main">
+  <div class="section-head"><div><span class="eyebrow">جعبه ابزار آنلاین</span><h2>ابزارها</h2></div><span id="toolCount" class="count"></span></div>
+  <nav id="categories" class="categories"></nav>
+  <div id="toolGrid" class="tool-grid"></div>
+  <div id="empty" class="empty" hidden>ابزاری با این نام پیدا نشد. عبارت دیگری جستجو کن.</div>
+</main>
+<section class="info"><div><span class="eyebrow">سادگی در اولویت</span><h2>یک ابزار، یک کار؛<br>بدون پیچیدگی اضافه.</h2><p>بسیاری از ابزارها فایل و متن را مستقیم در مرورگر پردازش می‌کنند. برای فایل‌های حساس، قبل از بارگذاری در هر وب‌سایتی، سیاست حریم خصوصی را بررسی کن.</p></div><div class="info-badges"><span>فارسی و راست‌چین</span><span>طراحی واکنش‌گرا</span><span>دسترسی آسان</span></div></section>
+<footer><div class="brand"><span class="logo">M</span><span>Mersad <b>Tools</b><small>ابزارهای کاربردی آنلاین</small></span></div><p>ساخته‌شده برای ساده‌تر کردن کارهای روزانه</p><small>© <span id="year"></span> Mersad Tools</small></footer>
+<div id="modal" class="modal" aria-hidden="true"><div class="modal-backdrop" data-close></div><section class="modal-box" role="dialog" aria-modal="true"><header><div><span class="eyebrow">ابزار آنلاین</span><h2 id="modalTitle"></h2></div><button class="close" data-close aria-label="بستن">×</button></header><div id="modalBody" class="modal-body"></div><div id="toast" class="toast" role="status"></div></section></div>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/qrcodejs/1.0.0/qrcode.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js"></script>
+<script src="app.js"></script>
+</body></html>
